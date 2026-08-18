@@ -1,7 +1,7 @@
 # Housing Price Prediction
 
 ## Overview
-This project predicts California housing prices using Machine Learning.
+This project predicts housing prices using Machine Learning.
 
 ## Models Used
 - Linear Regression
