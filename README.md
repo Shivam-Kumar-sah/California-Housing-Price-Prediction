@@ -1,4 +1,4 @@
-# California Housing Price Prediction
+# Housing Price Prediction
 
 ## Overview
 This project predicts California housing prices using Machine Learning.
